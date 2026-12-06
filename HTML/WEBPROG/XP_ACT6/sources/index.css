@@ -1,0 +1,110 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+@import "tailwindcss";
+
+@custom-variant dark (&) {
+  @media (prefers-color-scheme: dark) {
+    & {
+      @apply dark;
+    }
+  }
+}
+
+:root{
+  --bg: #F5F7FC;
+  --ink: #211F3D;
+  --ink-soft: #4B4870;
+  --primary: #4A4E9E;
+  --primary-deep: #34327A;
+  --gold: #F5B942;
+  --mint: #2FAE8B;
+  --mint-bg: #E1F5EE;
+  --coral: #E85480;
+  --coral-bg: #FCE4EC;
+  --sky: #3D8FD6;
+  --sky-bg: #E4F0FC;
+  --surface: #E7EAF7;
+  --surface-2: #FFFFFF;
+  --line: #D4D9F0;
+  --nav-bg: rgba(245, 247, 252, 0.9);
+  --grid-line: rgba(74, 78, 158, 0.05);
+  --shadow-soft: 0 16px 32px -16px rgba(52, 50, 122, 0.25);
+}
+
+[data-theme="dark"] {
+  --bg: #14132A;
+  --ink: #EDEBFB;
+  --ink-soft: #ABA7D6;
+  --primary: #8B90E8;
+  --primary-deep: #C7CBFB;
+  --mint: #4FD9AE;
+  --mint-bg: #17332B;
+  --coral: #F2789F;
+  --coral-bg: #3A1E2C;
+  --sky: #6FB7E8;
+  --sky-bg: #182B44;
+  --surface: #1E1C3E;
+  --surface-2: #241F4C;
+  --line: #34305F;
+  --nav-bg: rgba(20, 19, 42, 0.9);
+  --grid-line: rgba(139, 144, 232, 0.08);
+  --shadow-soft: 0 16px 32px -16px rgba(0, 0, 0, 0.5);
+}
+
+@theme inline{
+      --color-bg: var(--bg);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-primary: var(--primary);
+  --color-primary-deep: var(--primary-deep);
+  --color-gold: var(--gold);
+  --color-mint: var(--mint);
+  --color-mint-bg: var(--mint-bg);
+  --color-coral: var(--coral);
+  --color-coral-bg: var(--coral-bg);
+  --color-sky: var(--sky);
+  --color-sky-bg: var(--sky-bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--line);
+  --color-nav: var(--nav-bg);
+  --shadow-card: var(--shadow-soft);
+  --font-display: "Fredoka", system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "Space Mono", monospace;
+}
+
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  line-height: 1.5;
+  overflow-x: hidden;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+  color: var(--primary-deep);
+  line-height: 1.1;
+}
+
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+
+.grid-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background-image:
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse at top, black 40%, transparent 85%);
+}
+
+select, input[type="range"] { accent-color: var(--primary); }
