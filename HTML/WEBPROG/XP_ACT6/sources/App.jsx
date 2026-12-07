@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { INITIAL_QUESTS } from "./prop_data/quests";
 import Navbar from "./features/NavBar";
-// Note: Hero.jsx is not in your sources/features folder—remove this line (and <Hero /> in your JSX) if unused
+import Hero from "./features/Hero";
 import ProfileCard from "./features/ProfileCard";
 import TierCards from "./features/TierCards";
 import QuestBoard from "./features/QuestBoard";
@@ -10,7 +10,6 @@ import QuestModal from "./features/QuestModal";
 import ConfirmDeleteModal from "./features/ConfirmDeleteModal";
 import RestoreModal from "./features/RestoreModal";
 import Footer from "./features/Footer";
-import Hero from "./features/Hero";
 
 const DEFAULT_PROFILE = { name: "Ajax", cls: "Second-year Student", avatar: "🎒" };
 
