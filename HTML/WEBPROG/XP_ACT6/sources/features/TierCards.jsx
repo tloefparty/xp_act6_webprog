@@ -1,4 +1,4 @@
-import { TIER_INFO } from "../data/quests";
+import { TIER_INFO } from "../prop_data/quests";
 
 export default function TierCards() {
   return (

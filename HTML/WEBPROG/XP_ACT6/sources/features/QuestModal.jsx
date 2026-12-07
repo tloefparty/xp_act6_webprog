@@ -1,5 +1,5 @@
 import Modal from "./Modal";
-import { TIER_LABELS } from "../data/quests";
+import { TIER_LABELS } from "../prop_data/quests";
 
 export default function QuestModal({ quest, onClose, onAccept }) {
   const money =

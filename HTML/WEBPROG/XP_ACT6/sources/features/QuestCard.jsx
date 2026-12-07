@@ -1,4 +1,4 @@
-import { TIER_LABELS } from "../data/quests";
+import { TIER_LABELS } from "../prop_data/quests";
 
 const TIER_BORDER = {
   paid: "border-t-sky",

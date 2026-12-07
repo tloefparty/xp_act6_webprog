@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { AVATARS } from "../data/quests";
+import { AVATARS } from "../prop_data/quests";
 
 export default function ProfileCard({ profile, activeQuests, onSave }) {
   const [editing, setEditing] = useState(false);
