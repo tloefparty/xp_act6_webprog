@@ -1,12 +1,6 @@
 @import "tailwindcss";
 
-@custom-variant dark (&) {
-  @media (prefers-color-scheme: dark) {
-    & {
-      @apply dark;
-    }
-  }
-}
+@custom-variant dark (&:where(.dark, .dark *));
 
 :root{
   --bg: #F5F7FC;
